@@ -34,7 +34,7 @@ describe("parseSupportedMinors", () => {
 
 describe("readTemplateWindow", () => {
   it("reads the upstream list from DIAG-006", () => {
-    expect(readTemplateWindow(template)).toEqual(["1.30", "1.31"]);
+    expect(readTemplateWindow(template)).toEqual(["1.30", "1.31", "1.32"]);
   });
 });
 

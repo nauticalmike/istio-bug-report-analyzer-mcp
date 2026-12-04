@@ -13,13 +13,13 @@ impact: >
   Known CVEs may be unpatched, bug fixes are no longer backported, and newer
   Kubernetes versions may not be tested against this release.
 signals:
-  # Last verified 2026-10-20.
+  # Last verified 2026-12-04.
   # supported: upstream window from istio.io supported-releases (1.29 EOL 2026-10-15,
   #   1.28 EOL 2026-07-01). The weekly "Istio support window" workflow
   #   (scripts/check-istio-support.mjs) fails when this list drifts from istio.io.
   # supportedSolo: "Solo supports n-4 versions for Solo distributions of Istio" and
   #   n-4 patching applies "only with a -solo distribution of Istio, not community
-  #   Istio versions" (docs.solo.io/istio/1.31.x/reference/versions/, n = 1.31).
+  #   Istio versions" (docs.solo.io/istio/1.32.x/reference/versions/, n = 1.32).
   #   Shift by one minor when Solo ships a new stable minor.
   # Support is judged as of the capture date (BugReportStore.getCaptureInfo: newest log
   # timestamp, else istiod debug log prefix, cluster/events, pod times; info when none):
@@ -28,8 +28,8 @@ signals:
   # scripts/check-istio-support.mjs reports both when they drift.
   - source:
       type: version_support
-      supported: ["1.30", "1.31"]
-      supportedSolo: ["1.27", "1.28", "1.29", "1.30", "1.31"]
+      supported: ["1.30", "1.31", "1.32"]
+      supportedSolo: ["1.28", "1.29", "1.30", "1.31", "1.32"]
       endOfLife:
         "1.20": "2024-06-25"
         "1.21": "2024-09-27"
@@ -54,6 +54,7 @@ signals:
         "1.29": "2026-02-16"
         "1.30": "2026-05-14"
         "1.31": "2026-08-27"
+        "1.32": "2026-11-09"
     check:
       op: exists
 remediation:
