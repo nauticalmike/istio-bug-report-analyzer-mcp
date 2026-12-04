@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git+https://github.com/nauticalmike/istio-bug-report-analyzer-mcp.git"
   },
-  "author": "Michael Acostamadiedo",
+  "author": "nauticalmike",
   "files": [
     "dist/",
     "templates/",
